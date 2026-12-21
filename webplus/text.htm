@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+
+</style>
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../reset.css">
+    <link rel="stylesheet" href="./css/swiper-bundle.css">
+</head>
+
+<body>
+    <script src="./js/swiper-bundle.min.js"></script>
+
+    <div class="header" frag="面板1">
+        <div class="topBox">
+            <!-- 左侧的logo和单位名称 -->
+            <div class="top_logo">
+                <div class="school_logo">
+                    <img src="./images/school-logo.png" alt="">
+                </div>
+                <div class="youth_logo">
+                    <img src="./images/logo.png" alt="">
+                </div>
+                <div class="part">
+                    学生工作部、武装部
+                </div>
+            </div>
+
+            <div class="top_nav" id="wp_nav_w3" frag="窗口1">
+                <div frag="窗口内容">
+                    <ul class="wp_nav">
+                        <li class="nav-item {样式级别}">
+                            <!-- 这里表示第一个栏目 ： 校园资讯-->
+                            <a href="/_s49/_t2389/xyzx/list.psp" title="校园资讯" target="_self"><span
+                                    class="item-name">校园资讯</span></a>
+                            <i class="mark"></i>
+
+                            <!-- <ul class="sub-nav" style="width: 80px; height: 66px; top: 32px; left: 0px;">
+                                <li class="nav-item i1-1 " style="display: block; width: 100%;">
+                                    <a href="/_s49/_t2389/zxtz/list.psp" title="最新通知" target="_self"
+                                        style="display: block; width: auto;"><span class="item-name">最新通知</span></a><i
+                                        class="mark"></i>
+                                </li>
+                                <li class="nav-item i1-2 " style="display: block; width: 100%;">
+                                    <a href="/_s49/_t2389/xykx/list.psp" title="校园快讯" target="_self"
+                                        style="display: block; width: auto;"><span class="item-name">校园快讯</span></a><i
+                                        class="mark"></i>
+                                </li>
+                            </ul> -->
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="searchBox">
+            <div frag="窗口3">
+                <div frag="窗口内容"></div>
+            </div>
+        </div>
+        <div class="bannerBox">
+            <div frag="窗口2">
+                <div frag="窗口内容">
+                    <div class="swiper">
+                        <div class="swiper-wrapper">
+                            <!--[InfoCycleBegin]-->
+                            <!-- <div class="bannerContent"> -->
+                            <div class="swiper-slide">
+                                <!-- <img src={缩略图路径} alt=""> -->
+                                {图片}
+                            </div>
+                            <!-- </div> -->
+                            <!--[InfoCycleEnd]-->
+                        </div>
+                        <!-- 如果需要分页器 -->
+                        <div class="swiper-pagination"></div>
+
+                        <!-- 如果需要导航按钮 -->
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+
+                        <!-- 如果需要滚动条
+                            <div class="swiper-scrollbar"></div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="other">
+        <div>这里是其他内容</div>
+    </div>
+    <script>
+        var mySwiper = new Swiper('.swiper', {
+            // direction: 'vertical', // 垂直切换选项
+            loop: true, // 循环模式选项
+
+            // 如果需要分页器
+            pagination: {
+                el: '.swiper-pagination',
+            },
+
+            // 如果需要前进后退按钮
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+
+            // 如果需要滚动条
+            scrollbar: {
+                el: '.swiper-scrollbar',
+            },
+        })        
+    </script>
+    <style>
+        .other {
+            width: 100%;
+            font-size: 100px;
+            writing-mode: vertical-lr;
+            text-align: center;
+            display: flex;
+            align-items: center;
+        }
+
+        .bannerBox {
+            position: relative;
+            z-index: 1 !important;
+        }
+
+        .searchBox {
+            height: 100px;
+            width: 100%;
+        }
+
+        .swiper {
+            width: 100%;
+            /* width: 1400px; */
+            /* min-width: 1400px; */
+            height: 500px;
+        }
+
+        .swiper .swiper-wrapper .swiper-slide img {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            z-index: 1 !important;
+        }
+
+        /* 
+            .swiper img {
+                width: 830px;
+                height: 600px;
+                background-color: red;
+            } */
+
+
+
+        .header {
+            background-image: url(./images/background.jpg);
+            height: 1000px;
+
+            /* 背景图垂直、水平均居中 */
+            background-position: center center;
+            /* 背景图不平铺 */
+            background-repeat: no-repeat;
+            /* 当内容高度大于图片高度时，背景图像的位置相对于viewport固定 */
+            background-attachment: fixed;
+            /* 让背景图基于容器大小伸缩 */
+            background-size: cover;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        body {
+            margin: 0px;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .topBox {
+            width: 100%;
+            min-width: 1400px;
+            margin: 0;
+            position: sticky;
+            top: 0px;
+            padding-top: 10px;
+            height: 100px;
+            display: flex;
+            justify-content: space-between;
+            background-image: linear-gradient(rgba(230, 230, 230, 0.7), rgba(240, 240, 240, 0.5), rgba(255, 255, 255, 0));
+            z-index: 100 !important;
+        }
+
+        .top_logo {
+            margin: 10px 2px;
+            width: 35%;
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+        }
+
+        .top_logo img {
+            margin: 0 2px;
+            height: 50px;
+            width: auto;
+        }
+
+        .part {
+            margin: 0 2px;
+            font-size: 10px;
+            color: gray;
+        }
+
+        .top_nav {
+            width: 65%;
+            padding: 10px;
+        }
+
+        .top_nav>div>ul {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .wp_nav {
+            /* 整个导航栏的结构 */
+        }
+
+        .wp_nav * {
+            /* 选中导航栏里的所有元素，清除默认布局 */
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .wp_nav::after {
+            /* 伪元素选择器，在导航栏后插入一些东西 */
+
+        }
+
+        .wp_nav .nav-item {
+            /* 表示包括一级目录的 li 元素 */
+            /* background-color: blue;
+                border: solid white 2px; */
+            width: 100%;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .wp_nav .on {
+            /* 鼠标移入后会为当前指示的元素添加 on 的class，
+        实际上指向的是一个 li 这个 li 是包括一级、二级菜单在内的最大的 li */
+            position: relative;
+            z-index: 1000;
+        }
+
+        .wp_nav .nav-item .mark {
+            /* 存在于标题的 a 标签之后的一个遮罩 */
+
+        }
+
+        .wp_nav .nav-item a {
+            /* 一级标题的 a 标签 */
+            font-size: 16px;
+            width: 100%;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .wp_nav .nav-item a.parent {
+            /* 移入后会对当前一级导航的 a 标签添加 parent class */
+            transform: scale(1.1);
+            transition: transform 0.5s;
+        }
+
+
+        .wp_nav .nav-item a.parent:hover {
+            /* 移入后会对当前一级导航的 a 标签添加 parent class
+        这里是移入后显示的效果，与 on 是同时添加的 */
+        }
+
+
+        .wp_nav .nav-item a span.item-name {
+            /* a 标签里的 span 显示文字，item-name 就是 span 的class */
+
+            color: black;
+        }
+
+        .wp_nav .sub-nav {
+            /* sub-nav 是 子菜单的class，他被命名在 ul 上，和 li 是同级的 
+        包裹了整个子菜单，其中关于 on 和 parent 的添加规则和上面是一致的*/
+            /* border: solid white 1px; */
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.5);
+        }
+
+        .wp_nav .sub-nav .nav-item {
+            /* 子菜单的calss */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .wp_nav .sub-nav .nav-item .mark {
+            /* 子菜单的 遮罩效果, 子菜单的底色，会覆盖掉 sub-nav 的颜色 */
+            background-color: rgba(255, 255, 255, 0);
+        }
+
+        .wp_nav .nav-item .sub-nav .nav-item a {
+            /* 这里是下级菜单的样式，a标签 */
+            font-size: 12px;
+            text-align: center;
+            line-height: 50px;
+            width: 100%;
+            height: 50px;
+            padding: 0 auto;
+        }
+
+        .wp_nav .sub-nav .nav-item a.parent:hover {
+            /* 下级菜单的 ul 被激活后会添加 on，其下的 a 标签会添加 parent，这是鼠标移入后的效果 */
+
+        }
+
+        .wp_nav .sub-nav .nav-item a.parent {
+            /* 同上 */
+
+        }
+
+        .wp_nav .sub-nav .nav-item a span.item-name {
+            /* item-name 是 span 的 class 和上面是一样的，只不过这里对子菜单生效 */
+        }
+
+        .wp_nav .nav-item a.parent:hover span.item-name {
+            /* 表示激活当前菜单后并且鼠标放在一级菜单上时文字的变化效果 */
+        }
+
+        .wp_nav .nav-item a.parent span.item-name {
+            /* 同上，表示不移入时的效果 */
+        }
+
+        .wp_nav .sub-nav .nav-item a.parent:hover span.item-name {
+            /* 同上，作用在子菜单上 */
+        }
+
+        .wp_nav .sub-nav .nav-item a.parent span.item-name {
+            /* 同上作用在子菜单上 */
+        }
+
+
+        /* 动画测试 */
+
+        .wp_nav .on .sub-nav {
+            animation-name: test;
+            /* 标准语法 */
+            animation-duration: 0.1s;
+            animation-direction: reverse;
+            animation-fill-mode: forwards;
+            animation-timing-function: ease-out;
+        }
+
+        @keyframes test {
+            0% {
+                /* transform: scaleY(1); */
+                /* height: auto; */
+                /* margin: 0; */
+            }
+
+            100% {
+                /* transform: scaleY(0); */
+                /* height: 100px; */
+                /* margin: -200px 0 0 0; */
+            }
+        }
+    </style>
+
+</body>
+
+</html>

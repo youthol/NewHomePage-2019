@@ -1,0 +1,749 @@
+/*预定义*/
+* {
+  margin: 0 auto;
+  padding: 0;
+}
+body {
+  background-color: #eeeded;
+  font-family: "微软雅黑";
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+img {
+  border: 0;
+}
+a {
+  text-decoration: none;
+}
+ol,
+ul {
+  list-style: none;
+  width: auto;
+  height: 100%;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 100%;
+  font-weight: normal;
+}
+.all {
+  width: 100%;
+  height: auto;
+}
+.box-shadow {
+  box-shadow: 5px 5px 15px #a8a6a6;
+}
+/*top begin*/
+.top {
+  width: 100%;
+  height: 159px;
+  background-color: #fff;
+}
+.top-main {
+  width: 1440px;
+  height: 159px;
+}
+.top-main .logo {
+  float: left;
+  width: 412px;
+  height: 114px;
+  margin-top: 26px;
+  margin-left: 48px;
+}
+.top-main .nav {
+  width: 943px;
+  height: 159px;
+  float: left;
+}
+.nav li {
+  width: 104px;
+  height: 50px;
+  margin-top: 50px;
+  text-align: center;
+  float: left;
+  font-size: 20px;
+}
+.nav li a {
+  text-decoration: none;
+  line-height: 59px;
+  color: #4a4a4b;
+}
+.nav li a:hover {
+  background-color: #cecece;
+  display: block;
+}
+/*banner begin*/
+.banner {
+  width: 1440px;
+  height: 347px;
+  margin-top: 15px;
+  overflow: hidden;
+  background-image: url("../img/banner.jpg");
+}
+.zongzhi {
+  width: 500px;
+  height: 100px;
+  margin-top: 37px;
+  margin-left: 198px;
+}
+.zongzhi div {
+  width: 200px;
+  height: 30px;
+  margin: 20px 0px 0px 20px;
+  float: left;
+}
+.zongzhi img {
+  margin-top: 6px;
+  margin-right: 24px;
+  float: left;
+}
+.zongzhi p {
+  float: left;
+  line-height: 30px;
+  font-size: 25px;
+  color: #fff;
+}
+@keyframes dong1 {
+  0% {
+    opacity: 0;
+    margin-left: 50px; /*初始状态 透明度为0*/
+  }
+  18% {
+    opacity: 1;
+    margin-left: 20px;
+  }
+  100% {
+    opacity: 1;
+    margin-left: 20px; /*结尾状态 透明度为1*/
+  }
+}
+@keyframes dong2 {
+  0% {
+    opacity: 0;
+    margin-left: 50px; /*初始状态 透明度为0*/
+  }
+  18% {
+    opacity: 0;
+    margin-left: 50px; /*中间状态 透明度为0*/
+  }
+  36% {
+    opacity: 1;
+    margin-left: 20px;
+  }
+  100% {
+    opacity: 1;
+    margin-left: 20px; /*结尾状态 透明度为1*/
+  }
+}
+
+@keyframes dong3 {
+  0% {
+    opacity: 0;
+    margin-left: 50px; /*初始状态 透明度为0*/
+  }
+  36% {
+    opacity: 0;
+    margin-left: 50px; /*中间状态 透明度为0*/
+  }
+  54% {
+    opacity: 1;
+    margin-left: 20px;
+  }
+  100% {
+    opacity: 1;
+    margin-left: 20px; /*结尾状态 透明度为1*/
+  }
+}
+@keyframes dong4 {
+  0% {
+    opacity: 0;
+    margin-left: 50px; /*初始状态 透明度为0*/
+  }
+  54% {
+    opacity: 0;
+    margin-left: 50px; /*中间状态 透明度为0*/
+  }
+  72% {
+    opacity: 1;
+    margin-left: 20px;
+  }
+  100% {
+    opacity: 1;
+    margin-left: 20px; /*结尾状态 透明度为1*/
+  }
+}
+.dong1 {
+  animation: dong1 7s infinite;
+  -moz-animation: dong1 7s infinite;
+  -webkit-animation: dong1 7s infinite;
+  -o-animation: dong1 7s infinite;
+}
+.dong2 {
+  animation: dong2 7s infinite;
+  -moz-animation: dong2 7s infinite;
+  -webkit-animation: dong2 7s infinite;
+  -o-animation: dong2 7s infinite;
+}
+.dong3 {
+  animation: dong3 7s infinite;
+  -moz-animation: dong3 7s infinite;
+  -webkit-animation: dong3 7s infinite;
+  -o-animation: dong3 7s infinite;
+}
+.dong4 {
+  animation: dong4 7s infinite;
+  -moz-animation: dong4 7s infinite;
+  -webkit-animation: dong4 7s infinite;
+  -o-animation: dong4 7s infinite;
+}
+/*内容主体begin*/
+.list {
+  width: 1440px;
+  height: auto;
+  margin-top: 19px;
+  overflow: hidden;
+  padding-bottom: 20px;
+  display: flex;
+}
+.list .more {
+  width: 100%;
+  height: 30px;
+}
+.list .more a {
+  float: right;
+}
+.sixuanyi {
+  width: 680px;
+  height: auto;
+  /* margin-left: 25px; */
+  float: left;
+}
+.sixuanyi ul {
+  width: 548px;
+  height: 45px;
+  position: relative;
+  margin: 0px;
+}
+.sixuanyi .tongzhigonggao {
+  width: 173px;
+  height: 45px;
+  position: absolute;
+  left: 0px;
+}
+.sixuanyi .xuegongxinxi {
+  width: 173px;
+  height: 45px;
+  position: absolute;
+  left: 125px;
+}
+.sixuanyi .jiaowuxinxi {
+  width: 173px;
+  height: 45px;
+  position: absolute;
+  left: 250px;
+}
+.sixuanyi .jiuyexinxi {
+  width: 173px;
+  height: 45px;
+  position: absolute;
+  left: 375px;
+}
+.sixuanyi-nav ul li {
+  background-image: url("../img/sixuanyibg.png");
+}
+.sixuanyi-nav ul li a,
+.erxuanyi-nav ul li a {
+  line-height: 45px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 24px;
+  font-family: "隶书";
+  text-align: center;
+  display: block;
+  z-index: 0;
+}
+.sixuanyi-nav,
+.erxuanyi-nav {
+  width: 100%;
+  height: auto;
+}
+.sixuanyi .con-tab {
+  width: 680px;
+  height: 340px;
+  border-top: 2px solid #ddc192;
+  margin: 0px;
+  background-color: #fff;
+  padding: 20px;
+}
+.con-tab a {
+  text-decoration: none;
+  line-height: 30px;
+}
+.con-tab br {
+  border-bottom: 1px dashed #eeeeee;
+}
+.con-tab font.gray {
+  font-size: 17px;
+  line-height: 30px;
+  color: #0080c5;
+  float: right;
+}
+.flash {
+  width: 380px;
+  height: 340px;
+  border-top: 2px solid #ddc192;
+  margin-top: 44px;
+  margin-left: 10px;
+  background-color: #fff;
+  float: left;
+  position: relative;
+}
+.flash .carousel slide {
+  position: relative;
+  overflow: auto;
+}
+.flash .carousel-inner {
+  width: 345px;
+  /* margin: 30px auto auto 20px; */
+  margin: 30px 5px;
+  height: 280px;
+}
+.flash .item {
+  height: 345px;
+  height: auto;
+  list-style: none;
+  float: left;
+  display: block;
+}
+.flash .item img {
+  width: 345px;
+  height: 230px;
+}
+.flash .item p {
+  width: 345px;
+  height: auto;
+  line-height: 30px;
+  color: #0080c5;
+  text-align: center;
+  margin: 0px;
+}
+.erxuanyi {
+  width: 440px;
+  height: auto;
+  margin-left: 11px;
+  float: left;
+}
+.erxuanyi ul {
+  width: 375px;
+  height: 43px;
+  position: relative;
+  margin: 0px;
+}
+.erxuanyi .xiaolingdaojiedairi {
+  width: 200px;
+  height: 43px;
+  position: absolute;
+  left: 0px;
+}
+.erxuanyi .zhinengbumen {
+  width: 200px;
+  height: 43px;
+  position: absolute;
+  left: 160px;
+}
+.erxuanyi-nav ul li {
+  background-image: url("../img/erxuanyibg.png");
+}
+.erxuanyi-nav ul li a {
+  letter-spacing: -0.2em;
+}
+.erxuanyi .con-tab {
+  width: 440px;
+  height: 340px;
+  border-top: 2px solid #ddc192;
+  margin: 0px;
+  background-color: #fff;
+  padding: 20px;
+}
+/*网上服务大厅begin*/
+.dating {
+  width: 1440px;
+  height: 501px;
+  background-color: #0080c5;
+  overflow: hidden;
+}
+.dating a:hover {
+  text-decoration: none;
+}
+.dating .title {
+  width: 280px;
+  height: 48px;
+  font-size: 44px;
+  line-height: 48px;
+  color: #fff;
+  margin: 22px auto 0px auto;
+}
+.line1 {
+  width: 1002px;
+  height: 164px;
+  margin: 36px auto 0px auto;
+}
+.line2 {
+  width: 790px;
+  height: 164px;
+  margin: 28px auto 0px auto;
+}
+.tuwen_part {
+  width: 142px;
+  height: 164px;
+  float: left;
+}
+.part_margin {
+  margin-left: 73px;
+}
+.tuwen_part .tu {
+  width: 114px;
+  height: 114px;
+  border-radius: 50%;
+}
+.tu img {
+  width: 114px;
+  height: 114px;
+  -moz-transition: all 0.8s ease-in-out;
+  -webkit-transition: all 0.8s ease-in-out;
+  -o-transition: all 0.8s ease-in-out;
+  -ms-transition: all 0.8s ease-in-out;
+  transition: all 0.8s ease-in-out;
+}
+.tu img:hover {
+  -moz-transform: rotate(360deg);
+  -webkit-transform: rotate(360deg);
+  -o-transform: rotate(360deg);
+  -ms-transform: rotate(360deg);
+  transform: rotate(360deg);
+}
+.tuwen_part .wen {
+  width: 142px;
+  height: 30px;
+  margin-top: 20px;
+  font-size: 28px;
+  color: #fff;
+  text-align: center;
+}
+/*失物招领等~begin*/
+.fuwuxuesheng {
+  width: 1440px;
+  height: 513px;
+  overflow: hidden;
+  display: flex;
+}
+.shiwuzhaoling {
+  width: 480px;
+  height: 434px;
+  margin-top: 49px;
+  /* margin-left: 25px; */
+  float: left;
+  background: #fff;
+}
+.shiwuzhaoling .content {
+  width: 390px;
+  height: 358px;
+  font-size: 14px;
+  line-height: 28px;
+}
+.shiwuzhaoling .content a {
+  text-decoration: none;
+}
+.shiwuzhaoling .content font.gray {
+  float: right;
+}
+.min-top {
+  width: 100%;
+  height: 76px;
+}
+.min-top-font {
+  height: 45px;
+  margin-top: 25px;
+  margin-left: 12px;
+  float: left;
+  border-bottom: 2px #0080c5 dashed;
+}
+.shiwuzhaoling .min-top-font {
+  width: 350px;
+}
+.xuexifazhan .min-top-font {
+  width: 600px;
+}
+.liuyanban .min-top-font {
+  width: 270px;
+}
+.min-top-font .title {
+  width: 118px;
+  height: 45px;
+  margin: 0px;
+  background-color: #0080c5;
+  color: #fff;
+  font-size: 24px;
+  line-height: 45px;
+  text-align: center;
+  float: left;
+}
+.title a {
+  color: #fff;
+  text-decoration: none;
+}
+.title a:hover {
+  color: #fff;
+  text-decoration: none;
+}
+.min-top .more {
+  margin-top: 20px;
+  float: right;
+}
+.min-top .more a {
+  text-decoration: none;
+}
+.shiwuzhaoling .min-top img {
+  margin-top: 10px;
+  margin-left: 12px;
+  float: left;
+}
+.xuexifazhan {
+  width: 720px;
+  height: 434px;
+  margin-top: 49px;
+  /* margin-left: 26px; */
+  float: left;
+  background-color: #fff;
+}
+.xuexifazhan .content {
+  width: 640px;
+  height: 358px;
+  font-size: 14px;
+  line-height: 28px;
+}
+.xuexifazhan .content a {
+  text-decoration: none;
+}
+.xuexifazhan .content font.gray {
+  float: right;
+}
+.xuexifazhan .min-top img {
+  margin-top: 8px;
+  margin-left: 13px;
+  float: left;
+}
+.liuyanban {
+  width: 375px;
+  height: 434px;
+  margin-top: 49px;
+  margin-left: 30px;
+  float: left;
+  background-color: #fff;
+}
+.liuyanban iframe {
+  margin-left: 20px;
+}
+.liuyanban .min-top img {
+  margin-top: 10px;
+  margin-left: 11px;
+  float: left;
+}
+/*友情链接begin*/
+.youlian {
+  widows: 1440px;
+  height: 193px;
+}
+.youlian-main {
+  width: 1387px;
+  height: 177px;
+  background-color: #fdfbfb;
+}
+.title-img {
+  margin-top: 8px;
+  margin-left: 54px;
+  float: left;
+}
+.xiaonei {
+  width: 320px;
+  height: 177px;
+  margin-left: 55px;
+  float: left;
+}
+.xiaowai {
+  width: 320px;
+  height: 177px;
+  margin-left: 85px;
+  float: left;
+}
+.lianjie-title {
+  width: 138px;
+  height: 20px;
+  margin-top: 38px;
+  margin-left: 0px;
+  font-size: 18px;
+  color: #0080c5;
+}
+.links {
+  width: 320px;
+  height: 36px;
+  margin-top: 35px;
+}
+/*.link{
+	width: 316px;
+	height: 42px;
+	margin-top: 35px;
+	border: 2px solid #0080c5;
+	background-color: #d7d8da;
+}
+.link img{
+	float: right;
+	margin-top:4px;
+	margin-right: 4px;
+}
+.link p{
+	line-height: 42px;
+	font-size: 18px;
+	color: #4c4d4d;
+	margin-left: 27px;
+	float: left;
+}*/
+.weixin {
+  width: 336px;
+  height: 164px;
+  background-image: url("../img/weixin.jpg");
+  float: left;
+  margin-top: 6px;
+  margin-left: 57px;
+  border-left: 2px solid #bbbaba;
+}
+.footer {
+  width: 100%;
+  height: 240px;
+  background-image: url("../img/footerbg.jpg");
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  min-width: 1440px;
+}
+.footer-main {
+  width: 1440px;
+  height: 240px;
+}
+/*引用css*/
+
+.footerLeft {
+  width: 532px;
+  height: 140px;
+  margin-left: 91px;
+  margin-top: 37px;
+  float: left;
+}
+.footerRight {
+  width: 470px;
+  height: auto;
+  margin: 23px auto auto 140px;
+  float: left;
+}
+.footerLeft p {
+  color: #ffffff;
+  font-size: 20px;
+  font-family: "微软雅黑";
+  margin-top: 20px;
+}
+.footerLeft h1 {
+  color: #ffffff;
+  font-size: 20px;
+  font-family: "微软雅黑";
+  margin-top: 45px;
+}
+.weichat,
+.post,
+.phone {
+  margin-top: 20px;
+  width: 470px;
+  height: 42px;
+}
+.footerRight img {
+  margin-top: 11px;
+  float: left;
+}
+.footerRight p {
+  color: #ffffff;
+  font-size: 20px;
+  margin-left: 14px;
+  line-height: 42px;
+  font-family: "微软雅黑";
+  float: left;
+}
+.bodyLeftTop1 {
+  width: 1400px;
+  height: 79px;
+  font-size: 30px;
+  color: #5590d4;
+  background: #ccdbed;
+  line-height: 79px;
+}
+.bodyLeftTop1 a {
+  color: #5590d4;
+}
+.bodyLeftTop1 a:hover {
+  color: #0080c5;
+}
+.bodyLeftTop1 p {
+  margin-left: 100px;
+}
+.bodyRight {
+  font-size: 20px;
+  font-family: "微软雅黑";
+  overflow: hidden;
+}
+.bodyRight p {
+  margin-top: 30px;
+  margin-left: 232px;
+}
+.liucheng {
+  margin-left: 372px;
+}
+.liucheng2 {
+  margin-left: 0px;
+}
+#liucheng3 {
+  width: 518px;
+  height: 398px;
+  overflow: scroll;
+}
+
+.swzx-list {
+  height: 255px !important;
+  width: 90%;
+}
+.swzx-list-li {
+  display: flex;
+  justify-content: space-between;
+}
+.swzx-list-title {
+  margin: 0;
+  width: 70%;
+  font-size:16px;
+}
+.swzx-list-date {
+  margin: 0;
+  color: #0080c5;
+  width: 30%;
+  font-size: 16px;
+}
+.swzx-list-right {
+  width: 340px;
+  margin: 0 auto 0 5px;
+}
+hr {
+  margin: 0px !important;
+  border: 0 !important;
+  border-top: 1.5px dashed #999 !important;
+}

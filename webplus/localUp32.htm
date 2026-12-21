@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <title>Week4</title>
+    <script src="./js/vue.js"></script>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+<div>测试一下</div>
+    <div id="all000">
+        <h1>{{title}}</h1>
+        <div id="content">
+            <div id="text">
+                {{text}}
+            </div>
+               
+                       
+
+        </div>
+        <div></div><div></div><div></div><div></div>
+        <div></div><div></div><div></div><div></div>
+        <div id="footer">
+            <div @click="changeTo(1)" class="nav" id="nav_1">A7M4</div>
+            <div @click="changeTo(2)" class="nav" id="nav_2">A7R4</div>
+            <div @click="changeTo(3)" class="nav" id="nav_3">A7S3</div>
+        </div>
+    </div>
+<div>测试测试测试</div>
+    <script>
+        let data = {
+            title:'A7M4',
+            text:'SONY Alpha 7IV(别称:Alpha 7 IV,ILCE-7M4,A7M4,a7 IV;型号名:ILCE-7M4)是索尼(中国)有限公司于2021年10月21日发布的全画幅微单相机.SONY Alpha 7Ⅳ相机重量为573克(仅主机),外形尺寸宽度为131.3毫米,高度约为96.4毫米,厚度约为79.8毫米.SONY Alpha 7Ⅳ采用约3300万像素全画幅背照式ExmorR CMOS影像传感器,在低感光度下具备15级动态范围,并且实现了可扩展至ISO 50-204800的宽广感光范围,支持在Super 35毫米模式下采用4K 60p进行录制,以及在全画幅模式下采用7K超采样进行4K 30p录制,并且还支持10-bit色深和4:2:2色彩采样.',
+            img:'./images/A7M4.png',
+        }
+
+        let S3 = {
+            title:'A73',
+            text:'',
+            img:'./images/A7S3.png'
+        }
+
+        const vm =new Vue({
+            el:"#all000",
+            data,
+            methods:{
+                changeTo(flag){
+                    let obj1=document.getElementById("nav_1");
+                    let obj2=document.getElementById("nav_2");
+                    let obj3=document.getElementById("nav_3");
+                    switch(flag)
+                    {
+                        case 1:{
+                            obj1.style.backgroundColor="rgb(160, 219, 253)";
+                            obj2.style.backgroundColor="white";
+                            obj3.style.backgroundColor="white";
+                            data.title='A7M4';
+                            data.text='SONY Alpha 7IV(别称:Alpha 7 IV,ILCE-7M4,A7M4,a7 IV;型号名:ILCE-7M4)是索尼(中国)有限公司于2021年10月21日发布的全画幅微单相机.SONY Alpha 7Ⅳ相机重量为573克(仅主机),外形尺寸宽度为131.3毫米,高度约为96.4毫米,厚度约为79.8毫米.SONY Alpha 7Ⅳ采用约3300万像素全画幅背照式ExmorR CMOS影像传感器,在低感光度下具备15级动态范围,并且实现了可扩展至ISO 50-204800的宽广感光范围,支持在Super 35毫米模式下采用4K 60p进行录制,以及在全画幅模式下采用7K超采样进行4K 30p录制,并且还支持10-bit色深和4:2:2色彩采样.';
+                            data.img='./images/A7M4.png';
+                        }
+                        break;
+                        case 2:{
+                            obj2.style.backgroundColor="rgb(160, 219, 253)";
+                            obj1.style.backgroundColor="white";
+                            obj3.style.backgroundColor="white";
+                            data.title='A7R4';
+                            data.text='SONY Alpha 7RⅣA作为索尼微单系列中的画质旗舰，无论是超高像素的画面细节呈现、15级动态范围表现、10张/秒高速连拍、567个相位检测对焦点等、实时追焦等方面，都给广大用户带来了前所未有的摄影创作体验。在感受全新屏幕带来的视觉体验升级外，再一次被高画质所折服';
+                            data.img='./images/A7R4.png';
+                        }
+                        break;
+                        case 3:{
+                            obj3.style.backgroundColor="rgb(160, 219, 253)";
+                            obj2.style.backgroundColor="white";
+                            obj1.style.backgroundColor="white";
+                            data.title='A7S3';
+                            data.text='SONY Alpha 7SⅢ（别名别名：Alpha 7S III，ILCE-7SM3）是索尼于2020年7月28日发布的一款全画幅微单相机&#10;SONY Alpha 7SⅢ机身宽度约128.9毫米，高度约96.9毫米，厚度约80.8毫米；重量约为614克（仅主机）；配有黑色一种颜色&#10;SONY Alpha 7SⅢ采用约1210万像素全画幅背照式Exmor R CMOS影像传感器和BIONZ XR处理器，可达15+级动态范围，支持4K/120p视频拍摄，标准ISO范围达到80-102400（视频拍摄可扩展到ISO 80-409600，照片拍摄可扩展到ISO 40-409600），采用侧面翻转屏可实现全向翻转操作。';
+                            data.img='./images/A7S3.png';                           
+                        }
+                            break;
+                    }
+                }
+            }
+        })
+    </script>
+</body>
+</html>

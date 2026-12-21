@@ -1,0 +1,232 @@
+.columnsBox{
+  margin-top: 100px;
+}
+@media (min-width:100px) { 
+  .columnsContain{
+    background-color: #e5ffff;
+    width: 82%;
+    height: 250px;
+    box-shadow: 20px 20px 10px #d2eded;
+  }
+  .columnsHomeContain{
+    background-color: #fffbe7;
+    width: 82%;
+    height: 350px;
+    box-shadow: -20px 20px 10px #f3eed0;
+    float: right;
+  }
+  .columnsHomeHead div{
+    width: 80%;
+    line-height: 30px;
+  }
+  .pictureContain{
+    background-color: #f1ffef;
+    width: 82%;
+    height: 300px;
+    box-shadow: 20px 20px 10px #ccdfc9;
+  }
+  .videoContain{
+    background-color: #f1ffef;
+    width: 82%;
+    height: 300px;
+    box-shadow: -20px 20px 10px #ccdfc9;
+    float: right;
+  }
+  
+}
+@media (min-width:760px) { 
+  .columnsContain{
+    background-color: #e5ffff;
+    width: 82%;
+    height: 350px;
+    box-shadow: 35px 35px 10px #d2eded;
+  }
+  .columnsHomeContain{
+    background-color: #fffbe7;
+    width: 82%;
+    height: 500px;
+    box-shadow: -35px 35px 10px #f3eed0;
+    float: right;
+  }
+  .columnsHomeHead div{
+    width: 80%;
+    line-height: 50px;
+  }
+  .pictureContain{
+    background-color: #f1ffef;
+    width: 82%;
+    height: 450px;
+    box-shadow: 35px 35px 10px #ccdfc9;
+  }
+  .videoContain{
+    background-color: #f1ffef;
+    width: 82%;
+    height: 450px;
+    box-shadow: 35-px 35px 10px #ccdfc9;
+    float: right;
+  }
+}
+@media (min-width:900px) { 
+  .columnsContain{
+    background-color: #e5ffff;
+    width: 82%;
+    height: 500px;
+    box-shadow: 50px 40px 10px #d2eded;
+  }
+  .columnsHomeContain{
+    background-color: #fffbe7;
+    width: 82%;
+    height: 800px;
+    box-shadow: -50px 40px 10px #f3eed0;
+    float: right;
+  }
+  .columnsHomeHead div{
+    width: 80%;
+    line-height: 70px;
+  }
+  .pictureContain{
+    background-color: #f1ffef;
+    width: 82%;
+    height: 700px;
+    box-shadow: 50px 40px 10px #ccdfc9;
+  }
+  .videoContain{
+    background-color: #f1ffef;
+    width: 82%;
+    height: 700px;
+    box-shadow: -50px 40px 10px #ccdfc9;
+    float: right;
+  }
+}
+
+.columnsTag,.columnsHomeTag,.pictureTag,.videoTag{
+    letter-spacing:2px;
+    display: flex;
+    font-size: 2vw;
+    justify-content: space-evenly;
+    padding-top: 7%;
+}
+
+
+.columnsTag img,.columnsHomeTag img,.pictureTag img,.videoTag img{
+  width: 16%;
+  height: fit-content;
+}
+.stationary-png{
+position: relative;
+display: flex;
+padding-top:10%;
+}
+.stationary-item img{
+  width: 130%;
+  margin-left: 10%;
+  padding-left: 40%;
+}
+
+/* 辅导员之家 */
+.columnsHomeHead{
+  position: relative;
+  float: right;
+  margin-right: 25%;
+  width: 85%;
+  padding-top: 4%;
+  display: flex;
+}
+.columnsHomeHead div:nth-child(1){
+  background-color: #f6c4be;
+  vertical-align:middle;
+}
+.columnsHomeHead div:nth-child(2){
+  background-color: #f6f3be;
+  vertical-align:middle;
+}
+.columnsHomeHead div:nth-child(3){
+  background-color: #c5e0ef;
+    
+}
+p{
+  /* padding-top: 10%; */
+  vertical-align: middle;
+  text-align: center;
+  font-size: 0.2em;
+}
+
+.home-stationary-png{
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.home-stationary-png .home-stationary-item{
+  padding-top: 4%;
+  width: 40%;
+  padding-left: 5%;
+}
+
+/* 图片专区 */
+.pictureContain{
+  float: left;
+  margin-top: 100px;
+}
+.picture-lable{
+  background-color: white;
+  width: 20%;
+  line-height: 70px;
+  float: right;
+  margin-right: -8%;
+  margin-top: 2%;
+  position: relative;
+}
+.picture-lable p{
+  text-align: center;
+  font-size: 1vw;
+  letter-spacing:4px;
+  vertical-align: middle;
+}
+.picture-stationary-png{
+  display: flex;
+  flex-wrap: wrap;
+  width: 90%;
+}
+.picture-stationary-item{
+  padding-top: 5%;
+}
+.pictureTag span{
+  text-align: center;
+}
+/* 视频专区 */
+.videoContain{
+  margin-top: 100px;
+}
+.video-lable{
+  background-color: white;
+  width: 20%;
+  line-height: 70px;
+  float: left;
+  margin-left: -8%;
+  margin-top: 2%;
+  position: relative;
+}
+.video-lable p{
+  text-align: center;
+  font-size: 1vw;
+  letter-spacing:4px;
+  vertical-align: middle;
+}
+.video-stationary-png{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.video-stationary-item{
+  padding-top: 1%;
+  width: 50%;
+}
+.video-stationary-item img{
+  width: 70%;
+}
+.line{
+  margin-top: 15%;
+}
+.videoTag span{
+  text-align: center;
+}

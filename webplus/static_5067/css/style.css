@@ -1,0 +1,254 @@
+*{
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+	list-style: none;
+}
+body{
+	/*background-color: #f6ebcb;*/
+	background-color: #F3F7F8;
+	font-family: Microsoft Yahei;
+}
+img{
+	border:0;
+}
+a{
+	text-decoration: none;
+	color: #000;
+}
+.footer p{
+	text-align: center;
+}
+.container{
+	width: 80%;
+	margin: 0 auto;
+	background-color: #ecdcdc;
+	/*box-shadow: 0px 0px 20px #CACED4;*/
+	box-shadow: 0px 0px 20px #C7C7C7;
+}
+
+.lefttop{
+	width: 203px;
+	margin-top: 2px;
+	background-color: #b7d0a0;
+	height: 99.3%;
+	border-radius: 10px;
+	padding: 2px 14px 2px 16px;
+}
+.leftbottom{
+	width: 203px;
+	margin-top: 8px;
+	/*padding: 2px 14px 22px 16px;*/
+}
+
+.text{
+	height: 24px;
+	line-height: 24px;
+	margin-left: 6px;
+}
+.text a{
+	color: #000;
+}
+
+.content{
+	font-size: 16px;
+	margin-top: 16px;
+	margin-bottom:10px;
+	height:192px;
+	line-height: 2em;
+	overflow: hidden;
+}
+
+.content a:hover{
+    text-decoration:underline;
+}
+.country a{
+	margin:0 10px;
+	color:#9400d3;
+}
+.reduce-margin{
+	margin-top: 13px;
+	margin-bottom:16px;
+	height:224px;
+}
+.FocusPic .title{
+	padding-top:-21px;
+	margin-top: -1px;
+	
+}
+.title{
+	width: 131px;
+	height: 29px;
+
+	text-align: center;
+	
+	line-height: 29px;
+	background-color: #397a5d;
+	color: #fff;
+	border-radius: 5px 5px 0 0; 
+}
+.line{
+	width: 303px;
+	height: 3px;
+	margin-top: 10px;
+	background-color: #f05f5f;
+}
+.word{
+	padding: 10px 0 9px 6px;
+	font-size: 16px;
+	
+	line-height: 2em;
+}
+.word a{
+	color:#2E3092;
+}
+.word a:hover{
+	 text-decoration:underline;	
+}
+.add-padding{
+	/*line-height: 1.5em;*/
+	padding-bottom: 22px;
+}
+.container{
+	display: flex;
+
+}
+.left{
+	width: 23%;
+}
+.right{
+	width: 76%;
+	display: flex;
+	flex-wrap: wrap;
+
+}
+.famous{
+	background-color : #f4dddc;
+	margin: 15px auto;
+        overflow:auto;
+}
+.centercontent{
+	margin-top: 15px;
+	width: 40%;
+    padding-right: 94px;
+    font-size: 15px;
+    text-decoration: underline;
+}
+.centercontent li {
+        padding:5px 0px;
+}
+.centercontent a:hover{
+        color:blue;
+}
+.line-add-width{
+	width: 318px;
+	height: 3px;
+	margin-top: 10px;
+	background-color: #f05f5f;
+}
+.add-margin{
+	margin-top: 18px;
+}
+.add-margin2{
+	margin-top: 7px;
+}
+.bottom{
+	background-color : #f4dddc;
+	padding :20px 9px 25px 43px;
+	overflow: hidden;
+}
+.jttitle{
+	width: 112px;
+	border-bottom: 3px #124d12 solid;
+	font-size: 28px;
+}
+.jtline{
+	width: 995px;
+	height: 3px;
+	background-color: #9d9a9a;
+	margin-top: 37px;
+}
+.more{
+	
+	margin-top: -30px;
+}
+.pic{
+	margin-top: 23px;
+	text-align: center;
+}
+.picture{
+	margin-right:36px;
+}
+.picture a{
+	color: #b25d25;
+	display:block;
+}
+.picture a:hover{
+	text-decoration: underline;
+}
+
+/*图片的动态效果*/
+
+.picture a img{
+
+transition:All 0.4s ease-in-out;
+-webkit-transition:All 0.4s ease-in-out;
+-ms-transition:All 0.4s ease-in-out;
+-o-transition:All 0.4s ease-in-out;
+-moz-transition:All 0.4s ease-in-out;
+
+box-shadow:2px 2px 10px #000;
+
+}
+
+.picture a img:hover{
+
+transform:scale(1.1);
+-webkit-transform:scale(1.1);
+-o-transform:scale(1.1);
+-moz-transform:scale(1.1);
+-ms-transform:scale(1.1);
+
+ 
+}
+
+
+.footer{
+	background-color: #1b935b;
+	color: #fff;
+	border-radius: 5px;
+	line-height: 1.5em;
+	font-size: 14px;
+	padding:10px;
+       width: 80%;
+  margin:0 auto;
+}
+.footer a{
+	color: #fff;
+}
+.footer a:hover{
+	text-decoration: underline;
+}
+.header img{
+	height: 100%;
+	width: 100%;
+}
+.lefttop img{
+	height:24px; 
+	width:24px
+}
+.leftTopFlex{
+	display: flex;
+}
+.pic{
+	display: flex;
+	justify-content: space-around;
+	
+}
+.header{
+	margin: 0 auto;
+	width: 80%;
+}
+.add-padding{
+	height:224px;
+}

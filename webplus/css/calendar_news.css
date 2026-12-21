@@ -1,0 +1,30 @@
+@charset "UTF-8";
+/*日历新闻*/
+.clear { width:100%; height:0; line-height:0; font-size:0; overflow:hidden; clear:both; display:block; _display:inline; }
+.clearfix:after{clear: both;content: ".";display: block;height:0;visibility: hidden;}
+.clearfix{ display: block; *zoom:1; }
+
+.sudynews_rili_1.rili.rili *{ margin: 0; padding: 0;}
+.sudynews_rili_1.rili .con{ padding:5px 0px;}
+.sudynews_rili_1.rili .news_list {}
+.sudynews_rili_1.rili .news_list li.news{margin-top:26px;padding-top:10px;border-top:1px solid #eee;}
+.sudynews_rili_1.rili .news_list li.news.n1{margin-top:20px;padding-top:0px;border-top:none;}
+.sudynews_rili_1.rili .news_list li.news .news_time{float: left;width: 64px;height:58px !important;margin-right: 10px; background: #E8E8E8;text-align:center;}
+.sudynews_rili_1.rili .news_list li.news .news_time .news_year{line-height:20px;font-size:12px;color: #585858;}
+.sudynews_rili_1.rili .news_list li.news .news_time .news_days{font-size: 26px;color: #6F6F6F;line-height:35px !important;}
+.sudynews_rili_1.rili .news_list li.news .news_wz{padding:0px 0px;text-align:left;} 
+.sudynews_rili_1.rili .news_list li.news .news_title{line-height: 20px;padding: 4px;} 
+.sudynews_rili_1.rili .news_list li.news .news_title a {
+  line-height: 20px;
+  font-size: 14px;
+  color: #1E50AE !important;
+}
+.sudynews_rili_1.rili .news_list li.news .news_title a:hover {
+	color: #007bff !important;
+}
+.sudynews_rili_1.rili .news_list li.news .news_text a {
+  line-height: 20px;
+  font-size: 12px;
+	color: rgb(109, 109, 109);
+	text-decoration: none;
+}
