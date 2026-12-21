@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .redPoint{
+            height: 30px;
+            width: 30px;
+            border-radius: 15px;
+            background-color: red;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="box1">{标题}</div>
+ 
+    <div>{缩略图}</div>
+
+    <div class="box1"></div>
+    <div class="box1"></div>   
+
+    <div frag="面板1">
+                <div frag="窗口1">
+            <div class="redPoint"><div>①</div></div>
+            <div frag="窗口内容">
+                <!--[InfoCycleBegin]-->
+                <div>{作者}</div>
+                <div>{序号}</div>
+                <div>{发布时间}</div> 
+                <!--[InfoCycleEnd]-->
+            </div>
+        </div>
+    </div>    
+</body>
+</html>

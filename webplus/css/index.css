@@ -1,0 +1,52 @@
+html{
+    height:100%;
+}
+
+body{
+    height: 100%;
+}
+
+#all{
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between;  
+    height: 100%;
+}
+
+h1{
+    font-size: 30px;
+    font-weight: 1000;
+    margin: 20px;
+
+}
+
+#content{
+    display: flex;
+    justify-content: space-around;
+}
+
+#text{
+    width: 50%;
+    font-size: 20px;
+    line-height: 25px;
+}
+
+img{
+    width: 30%;
+}
+
+#footer{
+    display: flex;
+    justify-content: space-around;
+    margin:2%;
+    font-size: 50px;
+    padding: 10px;
+}
+
+#footer>div{
+    border-radius: 15px;
+    padding: 2% 5%;
+}
+#nav_1{
+    background-color: rgb(160, 219, 253);
+}

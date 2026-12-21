@@ -1,0 +1,33 @@
+.build a:hover {
+    -webkit-transition:all 0.25s ease-in-out;
+    -moz-transition:all 0.25s ease-in-out;
+    -ms-transition:all 0.25s ease-in-out;
+    -o-transition:all 0.25s ease-in-out;
+    transition:all 0.25s ease-in-out;
+}
+.school1 a:hover,
+.school2 a:hover,
+.school3 a:hover,
+.school4 a:hover,
+.school5 a:hover,
+.school6 a:hover,
+.school7 a:hover {
+    -webkit-transition:all 0.5s ease-in-out;
+    -moz-transition:all 0.5s ease-in-out;
+    -ms-transition:all 0.5s ease-in-out;
+    -o-transition:all 0.5s ease-in-out;
+    transition:all 0.5s ease-in-out;
+}
+.pic:hover, .footer-logo img:hover{
+    -webkit-animation: tada 1s .2s ease both;-moz-animation: tada 1s .2s ease both;}
+    @-webkit-keyframes tada{0%{-webkit-transform:scale(1);}
+    10%, 20%{-webkit-transform:scale(0.9) rotate(-3deg);}
+    30%, 50%, 70%, 90%{-webkit-transform:scale(1.1) rotate(3deg);}
+    40%, 60%, 80%{-webkit-transform:scale(1.1) rotate(-3deg);}
+    100%{-webkit-transform:scale(1) rotate(0);}}
+    @-moz-keyframes tada{0%{-moz-transform:scale(1);}
+    10%, 20%{-moz-transform:scale(0.9) rotate(-3deg);}
+    30%, 50%, 70%, 90%{-moz-transform:scale(1.1) rotate(3deg);}
+    40%, 60%, 80%{-moz-transform:scale(1.1) rotate(-3deg);}
+    100%{-moz-transform:scale(1) rotate(0);}}
+}

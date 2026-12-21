@@ -1,0 +1,11 @@
+body{background-color: #eeeded;font-family:"微软雅黑";}
+.sixuanyi-nav ul li a,.erxuanyi-nav ul li a{
+	line-height: 45px;
+	text-decoration: none;
+	color: #fff;
+	font-size: 24px;
+	font-family: "隶书";
+	text-align: center;
+	display: block;
+	z-index: 0;
+}

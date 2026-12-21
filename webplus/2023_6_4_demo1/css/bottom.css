@@ -1,0 +1,124 @@
+.bottomBox{
+  margin-top: 100px;
+  width: 100%;
+  float: left;
+  
+}
+.angle img{
+  width: 98%;
+    margin-left: 1%;
+    z-index: -1;
+    position: absolute;
+    margin-top: -3%;
+}
+.bottomBox0{
+  background-color: #cdf5ff;
+  width: 98%;
+  margin-left: 1%;
+}
+.bottomHeader{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding-top: 3%;
+}
+.bottomHeader img:nth-child(1){
+  width: 60%;
+  height: auto;
+}
+.bottomHeader img:nth-child(2){
+  width: 35%;
+  margin-left: 5%;
+  height: auto;
+}
+
+.bottom-left-contain1{
+  display: flex;
+  margin-top: 4%;
+}
+.bottom-left-contain1 a:nth-child(1){
+  font-size: 1vw;
+  color: rgb(51, 50, 50);
+  font-weight:500;
+}
+.bottom-left-contain1 a{
+  margin-right: 8%;
+  font-size: 1vw;
+  color: #626161;
+}
+.bottom-left-contain2{
+  margin-top: 10%;
+}
+.bottom-left-contain2 div{
+  letter-spacing:2px;
+  margin-top: 2%;
+  color: #797878;
+  font-size: 1vw;
+}
+.row{
+  width: 100%;
+}
+@media (min-width:100px) { 
+  .bottomRight div:nth-child(1) div{
+    display: none;
+  }
+  .vertical-line div{
+    display: none;
+  }
+}
+@media (min-width:760px) {
+  .bottomRight div:nth-child(1) div{
+    display: block;
+    background-color: antiquewhite;
+    width: 100%;
+    height: 16px;
+    margin-right: -60%;
+    float: right;
+    margin-top: 10%;
+    position: relative;
+  }
+  .vertical-line div{
+    width: 15px;
+    height: 90%;
+    margin-top: 42%;
+    margin-left: 77%;
+    background-color: #faebd7;
+    display: block;
+  }
+} 
+
+.contact-method{
+  margin-top: 7%;
+  float: left;
+}
+.contact-method span{
+  font-size: large;
+}
+.contact-logo{
+  margin-top: 6%;
+  display: flex;
+}
+.contact-logo img{
+  width: 15%;
+  height: auto;
+  margin-right: 5%;
+}
+.link{
+  float: left;
+  margin-top: 10%;
+  margin-bottom: 10%;
+}
+.link span{
+  letter-spacing:4px;
+  color: #797878;
+}
+.link-text{
+  display: flex;
+  flex-wrap: wrap;
+}
+.link a{
+  margin-top: 3%;
+  margin-right: 6%;
+  letter-spacing:2px;
+  color: #797878;
+}

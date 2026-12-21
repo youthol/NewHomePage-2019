@@ -1,0 +1,239 @@
+/* 整个 news 区域以及左面（校园快讯）和右面（最新通知、学工动态） */
+:root{
+    --newsTagFontSize:20px;
+    --newsBorderWidth:27px;
+}
+
+
+@media (min-width:100px) { 
+    .newsBox {
+        margin:0;
+        width: 100%;
+    }
+    .newsContain {
+        margin: 50px;
+        display: grid;
+        grid-template-columns: var(--newsBorderWidth) auto ;
+        grid-template-rows: var(--newsBorderWidth) auto ;
+    }
+    .searchBox{
+        position: relative;
+        z-index: 10;
+        width: 20%;
+        text-align: center;
+        margin-top: 47vw;
+    }
+ }
+ @media (min-width: 760px) { 
+    .newsBox {
+        margin:0;
+        width: 100%;
+    }
+    .newsContain {
+        margin: 50px;
+        display: grid;
+        grid-template-columns: var(--newsBorderWidth) auto ;
+        grid-template-rows: var(--newsBorderWidth) auto ;
+    }
+    .searchBox{
+        position: relative;
+        z-index: 10;
+        width: 20%;
+        text-align: center;
+        margin-top: 47vw;
+    }
+ }
+
+ @media (min-width: 900px) { 
+    .newsBox {
+        margin:0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+    }
+    .newsContain {
+        width: 40vw;
+        margin: 30px;
+        display: grid;
+        grid-template-columns: var(--newsBorderWidth) auto ;
+        grid-template-rows: var(--newsBorderWidth) auto ;
+    }
+    .searchBox{
+        position: relative;
+        z-index: 10;
+        width: 20%;
+        text-align: center;
+        padding-left: 3%;
+        margin-top: 47vw;
+    }
+ }
+ .searchBox div div button{
+    border: 0;
+    background-color: transparent;
+    cursor: pointer;
+ }
+ /* .searchBox div div button:hover> .search{
+    display: none;
+ } */
+ /* .searchBox div div button:hover>.search-after{
+    display: block;
+} */
+.searchBox div div button img{
+    width: 20px;
+}
+.search-after{
+    display: none;
+}
+.searchBox div div input{
+    border: 0;
+    color: white;
+    background-color: #d3d5d6;
+    border-radius: 5px;
+}
+.searchBox div div input:focus{
+    outline: none;
+}
+
+ 
+
+
+/* 设置首页的左右两栏 */
+.newsBoxLeft>.newsContain {
+    height: 800px;
+}
+
+.newsBoxRight>.newsContain {
+    height: 375px;
+}
+
+
+/* 边框及内容的布局 */
+.newsBorder1{
+    width: var(--newsBorderWidth);
+    height:var(--newsBorderWidth);
+    background-color: rgb(222, 215, 170);
+}
+.newsBorder2{
+    height: var(--newsBorderWidth);
+    width: 100%;
+    background-color: rgb(172, 213, 242);
+}
+.newsBorder3{
+    width: var(--newsBorderWidth);
+    height: 100%;
+    background-color: rgb(249, 226, 170);
+}
+/* 内容的布局 */
+.newsContent{
+    padding:10px;
+    background-color: #f1f1f1;
+    display: grid;
+    /* 分栏，第一个是标题，剩下五条是新闻标题 */
+    grid-template-rows: 30px auto auto auto auto auto;
+}
+
+.newsHead{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* 每条新闻的布局 */
+.newsArticle{
+    margin:5px 10px;
+    border-bottom: gray 1px solid;
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding:5px;
+}
+.newsTextBox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 新闻的标题及时间 */
+.newsTitleBox{
+    /* color: */
+}
+.newsTimeBox{
+    font-size: 14px;
+    color:grey;
+}
+
+/* 第一条的图片及内容 */
+.firstNewsArticle{
+    margin: 5px 10px;
+    border-bottom: gray 1px solid;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 5px;
+}
+.firstNewsArticleImg{
+    width: 40%;
+    margin: 0 5px;
+}
+.firstNewsArticleImg>img{
+    width: 100%;
+}
+.firstNewsArticleContent{
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.firstNewsArticleTitle{
+    width: 80%;
+}
+
+/* 以下是 栏目标题部分 */
+.newsTag{
+    margin: -10px 0 0 -20px;
+    width: 140px;
+    height: 40px;
+    font-size: var(--newsTagFontSize);
+    letter-spacing:4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.newsIcon{
+    width: 35px;
+    height: 25px;
+}
+
+.newsTagContent{
+    position: relative;
+    top:-9%;
+    /* border: green 1px solid; */
+}
+
+.newsLineBox{
+    position: absolute;
+    width: 100px;
+    height: calc(40px - var(--newsTagFontSize));
+}
+.newsUnderline{
+    border-radius: 10px;
+    margin: 2px;
+}
+
+.newsUnderline.yellow {
+    position: relative;
+    left: 10%;
+    border: rgb(242, 201, 103) 2px solid;
+    width: 70%;
+}
+
+.newsUnderline.blue{
+    position: relative;
+    left: 20%;
+    border:rgb(157, 207, 242) 2px solid;
+    width: 70%
+}
+
+
+/* 以上是标题栏目部分 */

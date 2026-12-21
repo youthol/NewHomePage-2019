@@ -1,0 +1,10 @@
+ul {
+    display:flex;
+    list-style: none;
+}
+h3 {
+    font-size: 18px;
+}
+.footer li a:hover {
+    text-decoration: none;
+}
